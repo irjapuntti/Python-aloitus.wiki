@@ -6,6 +6,6 @@ Github on pilvipohjainen versionhallintaohjelma. Sitä käytetään selaimesta k
 
 Rasekossa talon tietokoneisiin ei saa suoraan asentaa ohjelmia. Kaikki lisättävät ohjelmat on haettava Software Center -palvelimelta. Lisääminen tapahtuu käynnistysvalikon kautta.
 
-## Asennus oman kotikoneenssa
+## Asennus omassa kotikoneenssa
 
 Kotona ja testausverkossa ohjelmia voi asentaa suoraan. Github Desktop ladataan osoitteesta: [https://desktop.github.com/download/] (https://desktop.github.com/download/)  
